@@ -15,12 +15,12 @@ Here are some ways to contribute:
 Steps to making a code contribution
 Follow these steps to make your contribution:
 
-[Fork](https://help.github.com/articles/fork-a-repo/) the repository.
-[Clone](https://help.github.com/articles/cloning-a-repository/) your fork of the repository.
-Set up and start your local environment ([see steps here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Set-up-local-environment)).
-Make your code changes and test them in your local environment.
-Push your changes to your fork.
-Submit a [pull request](https://help.github.com/articles/using-pull-requests/) to bring your contribution into the production version.
+1. [Fork](https://help.github.com/articles/fork-a-repo/) the repository.
+1. [Clone](https://help.github.com/articles/cloning-a-repository/) your fork of the repository.
+1. Set up and start your local environment ([see steps here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Set-up-local-environment)).
+1. Make your code changes and test them in your local environment.
+1. Push your changes to your fork.
+1. Submit a [pull request](https://help.github.com/articles/using-pull-requests/) to bring your contribution into the production version.
 
 
 ## Getting Started with Git and Github
