@@ -5,7 +5,9 @@ Join us on Slack at http://slack.electricitymaps.com/ to see what we are working
 Here are some ways to contribute:
 
 [Find data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Find-data-sources)
+
 [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
+
 [Updating region capacities](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Update-region-capacities)
 [Building a new parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Building-a-new-parser)
 [Fixing a broken parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Fixing-a-broken-parser)
