@@ -4,15 +4,14 @@ Join us on Slack at http://slack.electricitymaps.com/ to see what we are working
 
 Here are some ways to contribute:
 
-[Find data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Find-data-sources)
+* [Find data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Find-data-sources)
+* [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
+* [Updating region capacities](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Update-region-capacities)
+* [Building a new parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Building-a-new-parser)
+* [Fixing a broken parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Fixing-a-broken-parser)
+* [Changes to the frontend](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Changes-to-the-frontend)
+* [Translating the app](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Translating-electricitymaps.com)
 
-[Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
-
-[Updating region capacities](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Update-region-capacities)
-[Building a new parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Building-a-new-parser)
-[Fixing a broken parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Fixing-a-broken-parser)
-[Changes to the frontend](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Changes-to-the-frontend)
-[Translating the app](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Translating-electricitymaps.com)
 Steps to making a code contribution
 Follow these steps to make your contribution:
 
