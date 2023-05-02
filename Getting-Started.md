@@ -21,3 +21,11 @@ Follow these steps to make your contribution:
 4. Make your code changes and test them in your local environment.
 5. Push your changes to your fork.
 6. Submit a [pull request](https://help.github.com/articles/using-pull-requests/) to bring your contribution into the production version.
+
+### Getting Started with Git and GitHub
+We want to ensure new and experienced users understand how to use Git and GitHub. Whether experienced or just starting, Git and GitHub are powerful and simple tools. For those just starting to use these tools for the first time, "Welcome!". Git and GitHub might be intimidating at first, but with a little practice, you will be a pro in no time. And don't worry, even experienced users of these tools need to go back and resharpen their knowledge of these tools. There are provided links below to get you started with Git and GitHub:
+
+* Github Download - [GitHub Desktop](https://desktop.github.com/)
+* GitHub Documentation - [GitHub Documentation](https://docs.github.com/en)
+* Git Download - [Git Download](https://git-scm.com/downloads)
+* Git Documentation - Git Documentation 
