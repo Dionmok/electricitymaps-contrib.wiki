@@ -28,4 +28,4 @@ We want to ensure new and experienced users understand how to use Git and GitHub
 * Github Download - [GitHub Desktop](https://desktop.github.com/)
 * GitHub Documentation - [GitHub Documentation](https://docs.github.com/en)
 * Git Download - [Git Download](https://git-scm.com/downloads)
-* Git Documentation - Git Documentation 
+* Git Documentation - [Git Documentation]https://git-scm.com/doc
