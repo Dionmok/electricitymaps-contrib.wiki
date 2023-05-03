@@ -28,5 +28,5 @@ We want to make sure that new and experienced users understand how to use Git an
 
 * GitHub Download - GitHub Desktop 
 * GitHub Documentation - [GitHub Docs](https://docs.github.com/en)
-* Git Download - [Git (git-scm.com)](https://git-scm.com/)
+* Git Download - [Git](https://git-scm.com/)
 * Git Documentation - [Git - Documentation](https://git-scm.com/doc)
